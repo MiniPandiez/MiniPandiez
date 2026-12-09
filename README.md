@@ -8,6 +8,7 @@ Statistics and Data Science student at the University of Toronto, seeking Softwa
 
 | Project | What it shows |
 |---|---|
+| [Options Strategy Analyzer](https://github.com/MiniPandiez/options-strategy-analyzer) ([live](https://minipandiez.github.io/options-strategy-analyzer/)) | React, TypeScript and Tailwind app: options strategies, exact break-evens, Greeks and stress tests |
 | [Invoice Risk Scorer](https://github.com/MiniPandiez/invoice-risk-scorer) | Explainable ML service: point-in-time SQL, scikit-learn, Flask, Docker |
 | [Quantitative Finance Lab](https://github.com/MiniPandiez/quantitative-finance-lab) | Price simulation, backtesting and Black-Scholes pricing in Python |
 | [TTC Delay Patterns](https://github.com/MiniPandiez/ttc-delay-patterns-analysis) | Data validation and time-series analysis on synthetic delay records |
@@ -15,4 +16,4 @@ Statistics and Data Science student at the University of Toronto, seeking Softwa
 
 ## Tools
 
-Python · SQL · C++ · Pandas · NumPy · Scikit-learn · Git · pytest · GitHub Actions
+Python · TypeScript · React · SQL · C++ · Pandas · NumPy · Scikit-learn · Git · pytest · GitHub Actions
